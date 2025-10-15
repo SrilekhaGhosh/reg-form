@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+
+    <form>
+        <h1>STUDENT REGISTRATION FORM</h1>
+
+        <div class="container">
+            <div>
+                <label>NAME</label>
+                <input type="text" placeholder="enter your name">
+                <span>(max 30 character a-z and A-Z)</span>
+            </div>
+
+
+            <div>
+
+                <label for="dob-day">Date of Birth</label>
+                <select id="dob-day">
+                    <option>Date</option>
+                    <option>01</option>
+                    <option>02</option>
+                    <option>03</option>
+                    <option>04</option>
+                    <option>05</option>
+                    <option>06</option>
+                    <option>07</option>
+                    <option>08</option>
+                    <option>09</option>
+                </select>
+                <select id="dob-month">
+                    <option>Month</option>
+                    <option>jan</option>
+                    <option>feb</option>
+                    <option>march</option>
+                    <option>april</option>
+                    <option>May</option>
+                    <option>june</option>
+                    <option>july</option>
+                    <option>aug</option>
+                    <option>sept</option>
+                    <option>oct</option>
+                    <option>nov</option>
+                    <option>dec</option>
+                </select>
+                <select id="dob-year">
+                    <option>Year</option>
+                    <option>2007</option>
+                    <option>2008</option>
+                    <option>2009</option>
+                    <option>2010</option>
+                    <option>2011</option>
+                    <option>2012</option>
+                    <option>2013</option>
+                    <option>2014</option>
+                    <option>2015</option>
+                </select>
+
+            </div>
+
+
+
+            <div>
+                <label>EMAIL ID</label>
+                <input type="email" placeholder="enter email">
+
+            </div>
+            <div>
+                <label>GENDER</label>
+
+                <label class="row-gap" for="male">male
+                    <input type="radio" id="Male" name="gender" value="male">
+                </label>
+
+                <label for="female">female
+                    <input type="radio" id="female" name="gender" value="female">
+                </label>
+            </div>
+
+
+            <div>
+                <label class="row-gap" for="address">ADDRESS</label>
+
+                <textarea id="address" name="address" rows="4" cols="30">
+
+</textarea>
+            </div>
+
+
+            <div>
+
+                <label>HOBBIES</label>
+
+                <label for="hobby1"> drawing
+                    <input type="checkbox" id="hobby1" name="hobby1" value="drawing">
+                </label>
+                <label for="hobby2">singing
+                    <input type="checkbox" id="hobby2" name="hobby2" value="singing">
+                </label>
+                <label for="hobby3"> dancing
+                    <input type="checkbox" id="hobby3" name="hobby3" value="dancing">
+                </label>
+                <label for="hobby4"> sketching
+                    <input type="checkbox" id="hobby4" name="hobby4" value=" sketching">
+                </label>
+
+                <label for="showInput">others
+                    <input type="checkbox" id="showInput"> </label>
+                     <input type="text" />
+
+            </div>
+
+            <label for="country">COUNTRY</label>
+            <select id="country" name="country">
+                <option value="">---Select Country---</option>
+                <option value="india">India</option>
+                <option value="australia">Australia</option>
+
+                <option value="nepal">Nepal</option>
+                <option value="japan">Japan</option>
+                <option value="Bhutan">Bhutan</option>
+                <option value="SriLanka">SriLanka</option>
+
+            </select>
+
+
+
+
+            <div class="button-sec">
+                <button>SUBMIT</button>
+
+                <button>RESET</button>
+            </div>
+
+
+        </div>
+    </form>
+
+
+
+
+</body>
+
+</html>

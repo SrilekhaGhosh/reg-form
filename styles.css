@@ -1,0 +1,52 @@
+.container {
+
+    /* align-items: center; */
+    /* display: block; */
+    /* margin-bottom: 10px; */
+    /* display: grid; */
+    background-color: #6A5ACD;
+    margin-left: 400px;
+    width: 700px;
+    /* outline: none; */
+}
+
+h1 {
+    text-align: center;
+    color: #6A5ACD;
+    text-decoration: underline;
+
+}
+
+label {
+
+    display: inline-block;
+
+
+    width: 120px;
+    color: #FFFFFF;
+    padding: 6px;
+}
+
+div {
+
+    margin: 10px;
+}
+
+
+.button-sec {
+    padding-left: 250px;
+    padding-bottom: 6px;
+}
+
+span {
+    color: #FFFFFF;
+}
+
+input {
+   width: auto;
+   outline: none;
+}
+
+.row-gap {
+    width: 80px;
+}
